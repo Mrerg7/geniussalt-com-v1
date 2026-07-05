@@ -3,7 +3,7 @@ export const SITE = {
   title: 'geniussalt.com • The Essential Seasoning of Genius | Premium Domain for Acquisition',
   description:
     'geniussalt.com — The Essential Seasoning of Genius. A premium brandable domain uniting the spark of genius with the grounding power of salt. Available for strategic acquisition by serious buyers.',
-  url: 'https://geniussalt.com',
+  url: 'https://geniussalt.com/',
   locale: 'en_US',
   acquisitionEmail: 'sales@desertrich.com',
   updated: '2026-06-23',

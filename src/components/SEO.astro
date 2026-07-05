@@ -13,7 +13,9 @@ const {
   path = '/',
 } = Astro.props;
 
-const canonical = new URL(path, SITE.url).href;
+const normalizedPath =
+  path === '/' ? '/' : path.endsWith('/') ? path : `${path}/`;
+const canonical = new URL(normalizedPath, SITE.url).href;
 
 const OG_IMAGE = `https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/0339b3a5-3603-430e-dc3c-d0448633c400/public`;
 
