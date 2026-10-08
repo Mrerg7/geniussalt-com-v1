@@ -30,8 +30,17 @@ const jsonLd = [
   },
   {
     '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url: canonical,
+    isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+    inLanguage: 'en-US',
+  },
+  {
+    '@context': 'https://schema.org',
     '@type': 'Product',
-    name: `${SITE.name} — Premium Domain Name`,
+    name: `${SITE.name} — Premium .com Domain for Sale`,
     description,
     url: SITE.url,
     category: 'Domain Name',
@@ -48,58 +57,9 @@ const jsonLd = [
       priceValidUntil: '2027-12-31',
       seller: {
         '@type': 'Organization',
-        name: 'Desert Rich',
+        name: SITE.name,
         email: SITE.acquisitionEmail,
       },
-      hasMerchantReturnPolicy: {
-        '@type': 'MerchantReturnPolicy',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-        returnMethod: 'https://schema.org/ReturnByMail',
-        applicableCountry: 'US',
-        merchantReturnDays: 0,
-      },
-      shippingDetails: {
-        '@type': 'OfferShippingDetails',
-        shippingRate: {
-          '@type': 'MonetaryAmount',
-          value: 0,
-          currency: 'USD',
-        },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          handlingTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 1,
-            maxValue: 3,
-            unitCode: 'd',
-          },
-          transitTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 0,
-            unitCode: 'd',
-          },
-        },
-        shippingDestination: {
-          '@type': 'DefinedRegion',
-          addressCountry: 'US',
-        },
-      },
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: 5,
-      bestRating: 5,
-      reviewCount: 1,
-    },
-    review: {
-      '@type': 'Review',
-      author: {
-        '@type': 'Organization',
-        name: SITE.name,
-      },
-      reviewBody:
-        'Premium domain uniting "Genius" and "Salt" — the essential seasoning of exceptional minds. A rare, multi-layered brand asset for peak performance, AI, creativity, education, and wellness ventures.',
     },
     image: OG_IMAGE,
   },
@@ -109,6 +69,7 @@ const jsonLd = [
     name: SITE.name,
     url: SITE.url,
     logo: OG_IMAGE,
+    description: SITE.description,
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'sales',
@@ -127,6 +88,7 @@ const jsonLd = [
 <meta name="robots" content="index, follow" />
 <meta name="google-site-verification" content="iq-W1u77bSorh-XpbnwLo3w6mEzB7MnVroIi7CBjOC0" />
 <meta name="theme-color" content="#09090b" />
+<meta name="format-detection" content="telephone=no" />
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content={SITE.name} />
@@ -148,6 +110,22 @@ const jsonLd = [
 
 <link rel="icon" href="https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/89284080-a6a5-4d38-eb47-da6077cd6300/public" />
 <link rel="apple-touch-icon" href="https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/89284080-a6a5-4d38-eb47-da6077cd6300/public" />
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+<link rel="preconnect" href="https://imagedelivery.net" crossorigin />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Space+Grotesk:wght@500;600;700&display=swap"
+  media="print"
+  onload="this.media='all'"
+/>
+<noscript>
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Space+Grotesk:wght@500;600;700&display=swap"
+  />
+</noscript>
 <link
   rel="stylesheet"
   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"

@@ -10,7 +10,7 @@ interface Props {
 
 const { label, variant = 'accent', class: className = '', icon } = Astro.props;
 
-const baseClasses = 'inline-flex items-center justify-center gap-x-3 px-9 py-4 font-semibold text-lg rounded-3xl transition-all group no-underline';
+const baseClasses = 'inline-flex min-h-12 items-center justify-center gap-x-3 px-9 py-4 font-semibold text-lg rounded-3xl transition-all group no-underline';
 
 const variantClasses: Record<string, string> = {
   accent: 'gold-glow hover:brightness-110 active:brightness-95 text-zinc-950 shadow-xl shadow-amber-400/25 w-full sm:w-auto',
@@ -21,6 +21,8 @@ const variantClasses: Record<string, string> = {
 
 <a
   href={ACQUISITION_MAILTO}
+  aria-label={`${label} for ${SITE.name}`}
+  data-cta="acquisition"
   class={`${baseClasses} ${variantClasses[variant] || variantClasses.accent} ${className}`}
 >
   <span>{label}</span>

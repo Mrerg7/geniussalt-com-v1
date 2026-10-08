@@ -1,8 +1,8 @@
 export const SITE = {
   name: 'geniussalt.com',
-  title: 'geniussalt.com • The Essential Seasoning of Genius | Premium Domain for Acquisition',
+  title: 'geniussalt.com | Premium Domain for Sale | Genius Salt',
   description:
-    'geniussalt.com — The Essential Seasoning of Genius. A premium brandable domain uniting the spark of genius with the grounding power of salt. Available for strategic acquisition by serious buyers.',
+    'Buy geniussalt.com, a premium .com domain for sale. A memorable, brandable name for AI, wellness, education, creativity, and peak-performance ventures. Request acquisition terms today.',
   url: 'https://geniussalt.com/',
   locale: 'en_US',
   acquisitionEmail: 'sales@desertrich.com',
