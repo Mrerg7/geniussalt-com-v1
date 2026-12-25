@@ -30,91 +30,17 @@ const jsonLd = [
   },
   {
     '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: `${SITE.name} — Premium Domain Name`,
+    '@type': 'WebPage',
+    name: `${SITE.name} — Domain for Sale`,
     description,
     url: SITE.url,
-    category: 'Domain Name',
-    brand: {
-      '@type': 'Brand',
-      name: SITE.name,
-    },
-    offers: {
-      '@type': 'Offer',
-      url: SITE.url,
-      price: '47500.00',
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-      priceValidUntil: '2027-12-31',
-      seller: {
-        '@type': 'Organization',
-        name: 'Desert Rich',
-        email: SITE.acquisitionEmail,
-      },
-      hasMerchantReturnPolicy: {
-        '@type': 'MerchantReturnPolicy',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-        returnMethod: 'https://schema.org/ReturnByMail',
-        applicableCountry: 'US',
-        merchantReturnDays: 0,
-      },
-      shippingDetails: {
-        '@type': 'OfferShippingDetails',
-        shippingRate: {
-          '@type': 'MonetaryAmount',
-          value: 0,
-          currency: 'USD',
-        },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          handlingTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 1,
-            maxValue: 3,
-            unitCode: 'd',
-          },
-          transitTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 0,
-            unitCode: 'd',
-          },
-        },
-        shippingDestination: {
-          '@type': 'DefinedRegion',
-          addressCountry: 'US',
-        },
-      },
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: 5,
-      bestRating: 5,
-      reviewCount: 1,
-    },
-    review: {
-      '@type': 'Review',
-      author: {
-        '@type': 'Organization',
-        name: SITE.name,
-      },
-      reviewBody:
-        'Premium domain uniting "Genius" and "Salt" — the essential seasoning of exceptional minds. A rare, multi-layered brand asset for peak performance, AI, creativity, education, and wellness ventures.',
-    },
-    image: OG_IMAGE,
   },
   {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
+    '@type': 'Thing',
     name: SITE.name,
+    description: 'Exact-match domain registration offered for sale. Serious offers considered via sales@desertrich.com.',
     url: SITE.url,
-    logo: OG_IMAGE,
-    contactPoint: {
-      '@type': 'ContactPoint',
-      contactType: 'sales',
-      email: SITE.acquisitionEmail,
-      availableLanguage: 'English',
-    },
   },
 ];
 ---
